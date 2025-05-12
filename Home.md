@@ -1,9 +1,10 @@
 ## Welcome to the SparseOreClusters wiki!
 
+If you are unfamiliar with Minecraft world gen, check out this brief description here: [https://github.com/bisson2000/SparseOreClusters/wiki/Understanding-how-ore-generation-is-handled-in-Minecraft](https://github.com/bisson2000/SparseOreClusters/wiki/Understanding-how-ore-generation-is-handled-in-Minecraft)
 
-Check out
-
-
+Once you feel ready to go, follow those 2 steps:
+1. a
+2. a
 
 ## What does this mod add?
 
