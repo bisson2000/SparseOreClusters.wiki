@@ -2,7 +2,7 @@ Any ore from any mod can be spawned in clusters, as long as your Kubejs/datapack
 
 To achieve this, follow these steps:
 
-For Kubejs:
+## For Kubejs
 1. In `kubejs/data`, create a directory with the modid of the ore you wish to make appear in a cluster. For example, if it is redstone from minecraft, you would create a directory named `minecraft`. If it were zinc from Create, then you would create a directory named `create`.
 2. In `kubejs/data/yourmodid`, create a folder named `worldgen`
 3. In `kubejs/data/yourmodid/worldgen`, create the folders named `configured_feature` and `placed_feature`
